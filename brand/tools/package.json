@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Builds the Kawthar Studio brand SVGs (wordmark as paths) and renders the PNGs",
+  "scripts": {
+    "svg": "node make.js ..",
+    "png": "bash render.sh"
+  },
+  "dependencies": {
+    "opentype.js": "^2.0.2"
+  }
+}
