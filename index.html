@@ -3,67 +3,231 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kawthar Studio – Apps, Websites und digitale Medien</title>
-  <meta name="description" content="Kawthar Studio entwickelt Apps, Websites und digitale Medien, unter anderem GoMosque und duas.pro.">
+  <title>Kawthar Studio – Websites und Apps</title>
+  <meta name="claude:search" content="One-page website of Kawthar Studio, a small web studio that designs and builds websites, apps and digital media for communities, associations and small businesses. Petrol-coloured hero with drawn browser and phone mock-ups, project cards, services, process steps and a contact band. Agency landing page, portfolio site.">
+  <meta name="description" content="Kawthar Studio plant, gestaltet und programmiert Websites und Apps für Vereine, Gemeinden und kleine Unternehmen. Persönlich betreut, ohne Tracking, Domain und Zugänge gehören dir.">
+  <meta name="theme-color" content="#0f6b74">
   <link rel="canonical" href="https://kawtharstudio.com/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/brand/png/apple-touch-icon-180.png">
-  <link rel="stylesheet" href="/style.css">
+  <meta property="og:title" content="Kawthar Studio – Websites und Apps">
+  <meta property="og:description" content="Websites und Apps für Vereine, Gemeinden und kleine Unternehmen. Persönlich betreut, von der Idee bis zum Livegang.">
+  <meta property="og:image" content="https://kawtharstudio.com/brand/png/kawthar-cover-1640x624.png">
+  <meta property="og:url" content="https://kawtharstudio.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand/png/apple-touch-icon-180.png">
+  <link rel="preload" href="fonts/outfit-600.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="/">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f6b74"/><g transform="translate(5.12 6.5) scale(0.84)"><path d="M14 32.28V53M20 25V53M26 21.92V53M32 21V53M38 21.92V53M44 25V53M50 32.28V53" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round"/><path d="M32 4.25C32 4.25 27.75 9.75 27.75 12.25a4.25 4.25 0 0 0 8.5 0C36.25 9.75 32 4.25 32 4.25Z" fill="#ffffff"/></g></svg>
-        Kawthar Studio
+      <a class="brand" href="#top" aria-label="Kawthar Studio, zum Seitenanfang">
+        <svg viewBox="5 4 54 54" aria-hidden="true"><path d="M14 32.28V53M20 25V53M26 21.92V53M32 21V53M38 21.92V53M44 25V53M50 32.28V53" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M32 4.25C32 4.25 27.75 9.75 27.75 12.25a4.25 4.25 0 0 0 8.5 0C36.25 9.75 32 4.25 32 4.25Z" fill="#fff"/></svg>
+        <div>Kawthar <span>Studio</span></div>
       </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#projekte">Projekte</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ablauf">Ablauf</a>
+        <a class="btn" href="#kontakt">Projekt anfragen</a>
+      </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="hero">
-      <h1>Apps, Websites und digitale Medien</h1>
-      <p>Kawthar Studio entwickelt eigene Projekte für die muslimische Community und baut Apps und Websites für Gemeinden, Vereine und andere Auftraggeber.</p>
-    </div>
+  <main id="top">
+    <section class="hero">
+      <svg class="dome" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 40V55M16 28V55M20 24V55M24 21.67V55M28 20.4V55M32 20V55M36 20.4V55M40 21.67V55M44 24V55M48 28V55M52 40V55" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><path d="M32 7C32 7 28.6 11.4 28.6 13.4a3.4 3.4 0 0 0 6.8 0C35.4 11.4 32 7 32 7Z" fill="#fff"/></svg>
+      <div class="wrap">
+        <div>
+          <h1>Websites und Apps, persönlich geplant und gebaut</h1>
+          <p class="lead">Für Vereine, Gemeinden und kleine Unternehmen. Ich gestalte und programmiere deine Seite selbst, von der ersten Idee bis zum Livegang, und bleibe auch danach dein Ansprechpartner.</p>
+          <div class="cta">
+            <a class="btn" href="#kontakt">Projekt anfragen</a>
+            <a class="btn ghost" href="#projekte">Arbeiten ansehen</a>
+          </div>
+          <ul class="ticks">
+            <li>Persönlich betreut, direkt vom Entwickler</li>
+            <li>Schnell auf dem Handy, ohne Tracking und Cookie-Banner</li>
+            <li>Domain, Code und Zugänge gehören dir</li>
+          </ul>
+        </div>
 
-    <section>
-      <h2>Projekte</h2>
-      <div class="cards">
-        <a class="card" href="https://gomosque.app">
-          <strong>GoMosque</strong>
-          <span>Moscheen und Veranstaltungen in deiner Nähe finden.</span>
-          <span class="url">gomosque.app →</span>
-        </a>
-        <a class="card" href="https://www.duas.pro">
-          <strong>duas.pro</strong>
-          <span>Bittgebete und Ziyarat in vielen Sprachen.</span>
-          <span class="url">duas.pro →</span>
-        </a>
+        <div class="devices" aria-hidden="true">
+          <div class="browser">
+            <div class="bar"><i></i><i></i><i></i><b>deine-gemeinde.de</b></div>
+            <div class="site-nav"><strong>Gemeinde am Fluss</strong><span>Termine · Gebetszeiten · Spenden</span></div>
+            <div class="site-hero">
+              <p>Willkommen in unserer Gemeinde</p>
+              <svg viewBox="0 0 400 128" preserveAspectRatio="xMidYMax slice">
+                <circle cx="318" cy="40" r="16" fill="#fbe3b8" opacity="0.8"/>
+                <path d="M0 128V104q60-14 120-4t120-6 160 2v32Z" fill="#c9663b" opacity="0.55"/>
+                <rect x="196" y="40" width="9" height="70" rx="2" fill="#5a3218"/>
+                <path d="M196 40l4.5-14 4.5 14Z" fill="#5a3218"/>
+                <path d="M222 112V86q0-30 38-42 38 12 38 42v26Z" fill="#6b3b1c"/>
+                <path d="M260 30q-3 5-3 8a3 3 0 0 0 6 0q0-3-3-8Z" fill="#6b3b1c"/>
+                <rect x="214" y="104" width="94" height="10" fill="#6b3b1c"/>
+                <rect x="314" y="54" width="9" height="56" rx="2" fill="#5a3218"/>
+                <path d="M314 54l4.5-13 4.5 13Z" fill="#5a3218"/>
+                <path d="M0 128v-12q100-10 200-2t200 0v14Z" fill="#4a2f17"/>
+              </svg>
+            </div>
+            <div class="times">
+              <div>Fadschr<b>06:24</b></div>
+              <div>Dhuhr<b>12:31</b></div>
+              <div class="now">Asr<b>14:28</b></div>
+              <div>Maghrib<b>16:42</b></div>
+              <div>Ischa<b>18:14</b></div>
+            </div>
+            <div class="events">
+              <div><em>JAN<b>09</b></em>Familientag mit Vortrag</div>
+              <div><em>JAN<b>16</b></em>Arabischkurs für Kinder</div>
+            </div>
+          </div>
+          <div class="phone">
+            <div class="scr">
+              <h4>Go<span>Mosque</span></h4>
+              <div class="map"></div>
+              <div class="row"><i></i><div>Vortrag am Freitag<small>2,4 km · 19:30</small></div></div>
+              <div class="row"><i></i><div>Gemeinsames Iftar<small>5,1 km · 17:10</small></div></div>
+            </div>
+          </div>
+          <span class="note">Beispielentwurf</span>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h2>Leistungen</h2>
-      <ul class="plain">
-        <li>Web- und Mobile-Apps (iOS, Android)</li>
-        <li>Websites für Moscheen, Vereine und Unternehmen</li>
-        <li>Digitale Medien: Grafik, Video, Übersetzung und Vertonung</li>
-      </ul>
+    <section class="band" id="projekte">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <h2>Eigene Projekte im Einsatz</h2>
+            <p class="lead">Zwei Plattformen, die ich selbst entwickelt habe und betreibe, vom Design bis zum Server.</p>
+          </div>
+        </div>
+        <div class="projects">
+          <a class="project" href="https://gomosque.app">
+            <div class="art gm" aria-hidden="true">
+              <div class="road" style="top:38%;transform:rotate(-8deg)"></div>
+              <div class="road" style="top:70%;transform:rotate(5deg)"></div>
+              <div class="pin" style="left:16%;top:24%"></div>
+              <div class="pin" style="left:78%;top:30%"></div>
+              <div class="pin" style="left:64%;top:72%"></div>
+              <div class="pin" style="left:26%;top:68%"></div>
+              <div class="label">Go<span>Mosque</span></div>
+            </div>
+            <div class="body">
+              <h3>GoMosque</h3>
+              <p>Moscheen und Veranstaltungen in deiner Nähe finden. Website, App und Hintergrunddienste aus einer Hand.</p>
+              <div class="tags"><span>Web-App</span><span>iOS und Android</span><span>Server</span></div>
+              <span class="go">gomosque.app →</span>
+            </div>
+          </a>
+          <a class="project" href="https://www.duas.pro">
+            <div class="art dp" aria-hidden="true">
+              <blockquote>
+                <div class="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+                <div class="de">Im Namen Gottes, des Allerbarmers, des Barmherzigen</div>
+              </blockquote>
+              <div class="langs"><span>AR</span><span>DE</span><span>EN</span><span>FA</span><span>UR</span></div>
+            </div>
+            <div class="body">
+              <h3>duas.pro</h3>
+              <p>Bittgebete und Ziyarat in vielen Sprachen, sauber gesetzt und schnell durchsuchbar, mit eigener Schnittstelle dahinter.</p>
+              <div class="tags"><span>Website</span><span>API</span><span>Mehrsprachig</span></div>
+              <span class="go">duas.pro →</span>
+            </div>
+          </a>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Kontakt</h2>
-      <div class="contact">
-        <p>Fragen, Ideen oder ein Projekt? Schreib uns.</p>
-        <a class="mail" href="mailto:hello@kawtharstudio.com">hello@kawtharstudio.com</a>
+    <section class="band services" id="leistungen">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <h2>Was ich für dich baue</h2>
+            <p class="lead">Vom einfachen Auftritt bis zur eigenen App. Du bekommst alles aus einer Hand und musst nicht zwischen Agentur, Grafiker und Hoster vermitteln.</p>
+          </div>
+        </div>
+        <div class="cols">
+          <div class="svc">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38M11 13h.01M16 13h.01M12 24h14M12 30h9"/></svg>
+            <h3>Websites</h3>
+            <p>Klar gegliedert, schnell und auf jedem Gerät gut lesbar.</p>
+            <ul><li>Moscheen und Vereine</li><li>Firmen und Selbstständige</li><li>Landingpages für Aktionen</li></ul>
+          </div>
+          <div class="svc">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6M19 14h10M19 20h10M19 26h6"/></svg>
+            <h3>Apps</h3>
+            <p>Wenn eine Website nicht reicht: Web-Apps und Apps für iPhone und Android.</p>
+            <ul><li>Termine, Anmeldungen, Mitglieder</li><li>Verwaltung im Browser</li><li>Anbindung an bestehende Daten</li></ul>
+          </div>
+          <div class="svc">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 34V22M17 34V16M24 34V12M31 34V16M38 34V22M6 40h36"/></svg>
+            <h3>Digitale Medien</h3>
+            <p>Damit dein Auftritt überall gleich aussieht.</p>
+            <ul><li>Logo und Grafik</li><li>Video</li><li>Übersetzung und Vertonung</li></ul>
+          </div>
+        </div>
+        <div class="always">
+          <h3>Bei jedem Projekt dabei</h3>
+          <ul class="ticks">
+            <li>Optimiert für Handy, Tablet und Desktop</li>
+            <li>Kurze Ladezeiten, auch bei schwachem Netz</li>
+            <li>Impressum und Datenschutz sauber eingebunden</li>
+            <li>Keine Tracker und keine Daten an Dritte ohne Grund</li>
+            <li>Domain und Konten laufen auf deinen Namen</li>
+            <li>Übergabe mit Einweisung, damit du nicht abhängig bist</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="ablauf">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <h2>So läuft ein Projekt ab</h2>
+            <p class="lead">Klare Schritte, und du siehst früh, wie es aussehen wird.</p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><h3>Gespräch</h3><p>Du erzählst, was du brauchst. Ich sage dir ehrlich, was sinnvoll ist und was es kostet.</p></li>
+          <li><h3>Entwurf</h3><p>Du bekommst einen klickbaren Entwurf und kannst Änderungen wünschen, bevor programmiert wird.</p></li>
+          <li><h3>Umsetzung</h3><p>Ich baue die Seite, fülle Inhalte ein und teste auf echten Geräten.</p></li>
+          <li><h3>Livegang</h3><p>Die Seite geht online, du bekommst alle Zugänge. Für Änderungen bin ich weiter da.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band about">
+      <div class="wrap">
+        <h2>Ein Studio, ein Ansprechpartner</h2>
+        <div class="text">
+          <p><strong>Hinter Kawthar Studio stehe ich, Muhsin Abboud, Softwareentwickler.</strong></p>
+          <p>Du arbeitest direkt mit mir, ohne Vertrieb oder Projektmanager dazwischen. Wer mit dir spricht, baut auch deine Seite und weiß deshalb, was geht und was nicht.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band contact" id="kontakt">
+      <div class="wrap">
+        <div>
+          <h2>Erzähl mir von deinem Projekt</h2>
+          <p class="lead">Ein paar Sätze reichen: was du vorhast, bis wann, und ob es schon eine Seite gibt. Ich melde mich mit einer ehrlichen Einschätzung.</p>
+        </div>
+        <div class="box">
+          <small>Schreib mir an</small>
+          <a class="mail" href="mailto:hello@kawtharstudio.com?subject=Projektanfrage">hello@kawtharstudio.com</a>
+          <a class="btn" href="mailto:hello@kawtharstudio.com?subject=Projektanfrage">E-Mail schreiben</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      <span>© 2026 Kawthar Studio – Inh. Muhsin Abboud</span>
-      <nav><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></nav>
+      <span>Kawthar Studio – Inh. Muhsin Abboud</span>
+      <nav><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
   </footer>
 </body>
